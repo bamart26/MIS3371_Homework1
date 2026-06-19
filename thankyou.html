@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!--
+    Name:   Bonifacio "Bam" Martinez
+    File:   MIS3371_Homework1 - thankyou.html
+    Date Created:  2026 - 06 - 14
+    Date last edit:  2026 - 06 - 18
+    Purpose:    MIS 3371 Homeowrk 1 - Thank you page if
+-->
+    <div id="logoContainer" class="logoContainer">
+            <img id="clinicLogo" class="logoImage" src="logo.png" alt="Coogs Medical patient registration logo">
+        </div>
+
+        <div>
+            <h1> Coogs Medical </h1>
+            <p> Today's Date: <span id = "todayDate"></span></p>
+        </div>
+    </header>
+
+    <main id="thankYouContent" class="thankYouContent">
+        <h2 id="thankYouHeading" class="formTitle"> Thank You </h2>
+
+        <p> Thank you for your submission.</p>
+        <p> Your patient registration form has been received</p>
+
+        <p>
+            <a id="returnFromLink" class="footerLink" href = "patient-form.html" > Return to Patient Registration form </a>
+        </p>
+    </main>
+
+    <footer id="siteFooter" class="siteFooter">
+        <p> Coogs Medical </p>
+        <p> 713 Coogs Ln </p>
+        <p> Houston, TX 77004 </p>
+        <p>
+            <a id="contactLink" class="footerLink" href = "mailto: bamart26@cougarnet.uh.edu" > Contact Us </a>
+        </p>
+    </footer>
+
+    <script>
+        const today = new Date ();
+        document.getElementById("todayDate").innerHTML = today.toDateString();
+    </script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+/*
+    Name:   Bonifacio "Bam" Martinez
+    File:   MIS3371_Homework1 - style.css
+    Date Created:  2026 - 06 - 15
+    Date last edit:  2026 - 06 - 18
+    Purpose:    MIS 3371 Homeowrk 1 - CSS Design (pretty)
+*/
+
+
+.siteHeader {
+    background-color: #ffffff;
+    color: #cc1212;
+    border: 2px solid #cc1212;
+    padding: 15px;
+    max-width: 90%;
+    margin: 0 auto 20px auto;
+}
+
+.logoImage {
+    width: 15%;
+    max-width: 160px;
+    height: auto;
+}
+
+.siteTitle {
+    color: #cc1212;
+    font-family: Georgia, "Times New Roman", serif;
+    text-align: center;
+}
+
+.dateLine {
+    color: #cc1212;
+}
+
+.formTitle {
+    color: #cc1212;
+    font-family: Georgia, "Times New Roman", serif;
+    text-align: center;
+}
+
+.patientForm {
+    background-color: #ffffff;
+    border: 1px solid #cc1212;
+    padding: 20px;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.sectionTitle {
+    background-color: #ffe0e0;
+    color: #cc1212;
+    padding: 8px;
+    border-left: 5px solid #cc1212;
+}
+
+/* Alignment for form labels and boxes */
+.formSection label {
+    display: inline-block;
+    width: auto;
+    margin-right: 5px;
+    margin-bottom: 10px;
+    color: #cc1212;
+}
+
+.formSection input[type="text"],
+.formSection input[type="password"],
+.formSection input[type="email"],
+.formSection input[type="tel"],
+.formSection select {
+    width: 170px;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+/* Checkbox and radio button alignment */
+.symptomCheckbox,
+.genderButton,
+.insuranceButton,
+.vaccinatedButton {
+    display: inline-block;
+    width: 170px;
+    margin-right: 20px;
+    color: #cc1212;
+}
+
+.genderLabel,
+.insuranceLabel,
+.vaccinatedLabel {
+    display: inline-block;
+    width: 135px;
+    font-weight: bold;
+    color: #cc1212;
+}
+
+/* Buttons */
+.formButton {
+    margin-top: 15px;
+    margin-right: 10px;
+    padding: 8px 18px;
+}
+
+/* Footer */
+.siteFooter {
+    background-color: #ffffff;
+    color: #cc1212;
+    border-top: 2px solid #cc1212;
+    margin: 20px auto 0 auto;
+    padding: 15px;
+    max-width: 90%;
+}
+
+.footerLink {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.footerLink:visited {
+    color: #ffe0e0;
+}
+
+
+
